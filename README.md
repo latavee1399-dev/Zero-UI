@@ -4,7 +4,7 @@
 ธีมมืดพร้อม 7 สไตล์ แถบหมวดอยู่ด้านบน การ์ดเรียงซ้าย-ขวา ใช้ได้ทั้งมือถือและ PC ฟอนต์ Builder Sans
 
 ```lua
-local UI = loadstring(game:HttpGet("https://raw.githubusercontent.com/ZeroHubX2/TEST1/refs/heads/main/Test%2011"))()
+local UI = loadstring(game:HttpGet("https://raw.githubusercontent.com/ZeroHubX2/TEST1/refs/heads/main/Test%2011](https://raw.githubusercontent.com/latavee1399-dev/Zero-UI/refs/heads/main/Zero_X_Delex.lua)"))()
 ```
 
 > 📜 **ผลงานต้นฉบับของทีม Zero Hub** ลิขสิทธิ์เป็นของ Zero Hub แจกภายใต้ [MIT License](LICENSE) ใช้ฟรี แก้ได้ แจกต่อได้ แต่ห้ามลบลิขสิทธิ์หรืออ้างว่าเป็นของตัวเอง ดูรายละเอียดที่ [ไลเซนส์และเครดิต](#-ไลเซนส์และเครดิต)
